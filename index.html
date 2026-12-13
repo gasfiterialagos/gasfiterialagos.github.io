@@ -30,7 +30,7 @@
   "image": "https://gasfiterialagos.github.io/img/og.jpg",
   "logo": "https://gasfiterialagos.github.io/img/logo.png",
   "telephone": "+56993992990",
-  "priceRange": "$20.000 - $70.000",
+  "priceRange": "$20.000 - $100.000",
   "areaServed": [
     {"@type": "City", "name": "Concepción"},
     {"@type": "City", "name": "Talcahuano"},
@@ -42,10 +42,8 @@
   "sameAs": ["https://www.instagram.com/gasfiterialagos"],
   "makesOffer": [
     {"@type": "Offer", "name": "Visita técnica", "price": "20000", "priceCurrency": "CLP"},
-    {"@type": "Offer", "name": "Mantención preventiva calefón tiro natural", "price": "45000", "priceCurrency": "CLP"},
-    {"@type": "Offer", "name": "Mantención preventiva calefón tiro forzado", "price": "55000", "priceCurrency": "CLP"},
-    {"@type": "Offer", "name": "Mantención profunda calefón tiro natural", "price": "60000", "priceCurrency": "CLP"},
-    {"@type": "Offer", "name": "Mantención profunda calefón tiro forzado", "price": "70000", "priceCurrency": "CLP"}
+    {"@type": "Offer", "name": "Mantención correctiva y reparación (mano de obra)", "price": "40000", "priceCurrency": "CLP"},
+    {"@type": "Offer", "name": "Mantención profunda con kit de repuestos", "price": "65000", "priceCurrency": "CLP"}
   ]
 }
 </script>
@@ -642,6 +640,12 @@ footer a{color:var(--muted)}
 .ho-two div:nth-child(2) em{font-size:.58rem}
 .ho-two i{font:700 .6rem/1 var(--mono);letter-spacing:.1em;color:var(--blue2);font-style:normal;margin-top:4px}
 @media (max-width:420px){.ho-row.ho-m{flex-direction:column;align-items:stretch}.ho-two{align-items:stretch}.ho-two div{justify-content:space-between}.ho-two i{align-self:flex-end}}
+.map-real{position:relative;width:100%;aspect-ratio:600/440;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#081224}
+.map-real iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:invert(.92) hue-rotate(180deg) saturate(.8) brightness(.95)}
+@media (max-width:860px){.map-real{order:-1;aspect-ratio:4/3}}
+.ho-mini .vt{font:700 .62rem/1 var(--mono);letter-spacing:.1em;color:var(--blue2);font-style:normal;margin-top:4px}
+.map-fallback{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;color:var(--blue2);font-weight:700;text-decoration:none;background:radial-gradient(circle at 50% 50%,rgba(77,168,255,.15),transparent 60%),#081224}
+.map-real iframe{z-index:1}
 </style>
 </head>
 <body>
@@ -659,8 +663,8 @@ footer a{color:var(--muted)}
     <nav class="nav" aria-label="Secciones">
       <a href="#tarifas">Tarifas</a>
       <a href="#resenas">Reseñas</a>
-      <a href="#por-dentro">Proceso</a>
       <a href="#trabajos">Trabajos</a>
+      <a href="#otros">Estufas y cocinas</a>
       <a href="#cobertura">Cobertura</a>
       <a href="#agendar">Agendar</a>
     </nav>
@@ -675,7 +679,7 @@ footer a{color:var(--muted)}
       <div class="hero-copy">
         <p class="zone fade">📍 <b>Concepción</b> · <b>Talcahuano</b> · <b>Hualpén</b> · <b>San Pedro de la Paz</b> · <b>Chiguayante</b></p>
         <h1><span class="ln"><span>Servicio técnico</span></span><span class="ln"><span>de calefones</span></span><span class="ln"><span class="blue">a domicilio</span></span></h1>
-        <p class="lead fade d1">Mantención profunda con <b style="color:var(--fg)">kit de repuestos nuevos incluido</b>, reparación y cambio de calefón. Precio cerrado antes de empezar y garantía de 3 meses por escrito.</p>
+        <p class="lead fade d1">Mantención profunda con <b style="color:var(--fg)">kit de repuestos nuevos incluido</b>, reparación, instalación, cambio de calefón y conversión de gas. Precio cerrado antes de empezar y garantía de 3 meses por escrito.</p>
 
         <div class="ctas fade d2">
           <a class="btn btn-wa" data-wa href="https://wa.me/56993992990" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar por WhatsApp</a>
@@ -684,6 +688,7 @@ footer a{color:var(--muted)}
         <div class="chips fade d3">
           <span class="chip"><img src="img/sec.png" alt="">Instalador de gas autorizado <b>SEC Clase 3</b></span>
           <span class="chip"><i>3</i>Meses de <b>garantía escrita</b></span>
+          <span class="chip"><i>15</i>Años de <b>experiencia</b></span>
         </div>
       </div>
       <div class="hero-offer fade d2">
@@ -691,21 +696,21 @@ footer a{color:var(--muted)}
         <a href="#tarifas" class="ho-star">
           <span class="hs-tag">MANTENCIÓN PROFUNDA</span>
           <span class="hs-sub">Para calefones de más de 5 años · <b>kit de repuestos nuevos incluido</b></span>
-          <span class="hs-prices"><span><em>Tiro natural</em><b data-count="60000">$60.000</b></span><span><em>Tiro forzado</em><b data-count="70000">$70.000</b></span></span>
-          <span class="hs-vt">VALOR TOTAL · GARANTÍA ESCRITA 3 MESES</span>
-          <span class="hs-pics"><img src="img/kit1.jpg" alt="Kit de repuestos de desgaste"><img src="img/kit2.jpg" alt="Flowswitch"><i>Membrana, sellos, microswitch, flowswitch y más</i></span>
+          <span class="hs-prices"><span><em>Valor total · repuestos incluidos</em><b data-count="65000">$65.000</b></span></span>
+          <span class="hs-vt">GARANTÍA ESCRITA 3 MESES</span>
+          <span class="hs-pics"><img src="img/kit1.jpg" alt="Kit de repuestos de desgaste"><img src="img/kit2.jpg" alt="Repuestos de la válvula de agua"><i>Membrana, prensaestopa, estabilizador de caudal y microswitch</i></span>
         </a>
         <a class="btn btn-wa hs-btn" data-wa="Hola, quiero agendar una mantención profunda para mi calefón." href="https://wa.me/56993992990" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar mantención profunda</a>
-        <div class="ho-mini"><a href="#tarifas"><span>Visita técnica</span><b>$20.000</b></a><a href="#tarifas"><span>Preventiva <small>(menos de 5 años)</small></span><b>$45.000</b></a></div>
-        <p class="ho-note">Repuestos mayores se cotizan aparte y solo con tu aprobación.</p>
+        <div class="ho-mini"><a href="#tarifas"><span>Visita técnica</span><b>$20.000</b><em class="vt">VALOR TOTAL</em></a><a href="#tarifas"><span>Correctiva</span><b>$40.000</b><em class="vt">VALOR TOTAL</em></a></div>
+        <p class="ho-note">Otros repuestos solo se cambian si presentan falla o deterioro, y siempre con tu aprobación.</p>
       </div>
     </div>
   </section>
 
   <div class="marquee" aria-hidden="true">
     <div class="track">
-      <span>Visita técnica</span><span>Reparación</span><span>Mantención profunda</span><span>Cambio de calefón</span><span>Tiro natural</span><span>Tiro forzado</span><span>Todas las marcas</span><span>Garantía escrita</span>
-      <span>Visita técnica</span><span>Reparación</span><span>Mantención profunda</span><span>Cambio de calefón</span><span>Tiro natural</span><span>Tiro forzado</span><span>Todas las marcas</span><span>Garantía escrita</span>
+      <span>Visita técnica</span><span>Reparación</span><span>Mantención profunda</span><span>Cambio de calefón</span><span>Instalación</span><span>Conversión de gas</span><span>Tiro natural</span><span>Tiro forzado</span><span>Todas las marcas</span><span>Garantía escrita</span>
+      <span>Visita técnica</span><span>Reparación</span><span>Mantención profunda</span><span>Cambio de calefón</span><span>Instalación</span><span>Conversión de gas</span><span>Tiro natural</span><span>Tiro forzado</span><span>Todas las marcas</span><span>Garantía escrita</span>
     </div>
   </div>
 
@@ -727,67 +732,11 @@ footer a{color:var(--muted)}
     </div>
   </section>
 
-  <!-- CALEFÓN POR DENTRO: se desarma al hacer scroll -->
-  <section class="inside" id="por-dentro">
-    <div class="inside-stick">
-      <div class="wrap inside-grid">
-        <div>
-          <div class="head-in"><span class="label">Mantención profunda, paso a paso</span><h2 style="margin-top:16px">Así trabajamos tu calefón</h2><p class="lead" style="margin-top:14px">Baja y mira lo que hacemos por dentro en una mantención profunda.</p></div>
-          <ol class="in-steps" id="in-steps">
-            <li><i>01</i><div><b>Abrimos el equipo</b><span>Retiramos la carcasa y revisamos el estado general.</span></div></li>
-            <li><i>02</i><div><b>Desarme pieza por pieza</b><span>Separamos intercambiador, quemador, cuerpo de agua y válvula de gas.</span></div></li>
-            <li><i>03</i><div><b>Limpieza profunda</b><span>Sacamos el hollín del intercambiador y escobillamos el quemador tubo por tubo.</span></div></li>
-            <li><i>04</i><div><b>Cambiamos el kit de desgaste</b><span>Membrana, microswitch, flowswitch, prensaestopa, sellos y bujías nuevas.</span></div></li>
-            <li><i>05</i><div><b>Armado y prueba final</b><span>Ajustamos, probamos fugas y encendido, y te entregamos el informe.</span></div></li>
-          </ol>
-          <div class="in-bar"><span id="in-bar"></span></div>
-        </div>
-        <svg class="in-svg" id="in-svg" viewBox="-80 0 680 620" role="img" aria-label="Calefón desarmándose: carcasa, intercambiador, quemador, cuerpo de agua y repuestos del kit">
-  <defs>
-    <linearGradient id="cu" x1="0" x2="1"><stop offset="0" stop-color="#b8612e"/><stop offset=".5" stop-color="#e59a5c"/><stop offset="1" stop-color="#9c4d22"/></linearGradient>
-    <linearGradient id="br" x1="0" x2="1"><stop offset="0" stop-color="#a77c2c"/><stop offset=".5" stop-color="#e8c36a"/><stop offset="1" stop-color="#8c6420"/></linearGradient>
-    <linearGradient id="cov" x1="0" x2="1"><stop offset="0" stop-color="#f3f5f8"/><stop offset="1" stop-color="#cfd6df"/></linearGradient>
-    <radialGradient id="fl" cx=".5" cy="1" r="1"><stop offset="0" stop-color="#bfe3ff"/><stop offset=".45" stop-color="#4da8ff"/><stop offset="1" stop-color="#4da8ff" stop-opacity="0"/></radialGradient>
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  </defs>
-  <!-- placa trasera -->
-  <g id="L-back"><rect x="160" y="70" width="200" height="460" rx="22" fill="#17202e" stroke="#2b4168"/><rect x="235" y="40" width="50" height="36" rx="6" fill="#2a3446"/></g>
-  <!-- intercambiador -->
-  <g id="L-hx"><rect x="178" y="110" width="164" height="110" rx="10" fill="url(#cu)"/>
-    <g stroke="#7a3a16" stroke-width="2" opacity=".55"><path d="M190 120v90M204 120v90M218 120v90M232 120v90M246 120v90M260 120v90M274 120v90M288 120v90M302 120v90M316 120v90M330 120v90"/></g>
-    <path d="M178 140h-14v60h14M342 140h14v60h-14" fill="none" stroke="#c97a3f" stroke-width="6" stroke-linecap="round"/>
-    <rect id="soot" x="178" y="110" width="164" height="110" rx="10" fill="#1b1410" opacity=".75"/></g>
-  <!-- quemador -->
-  <g id="L-burn"><g id="flames" opacity=".9"><path d="M196 282q8-34 0-52q12 20 8 52zM222 282q8-34 0-52q12 20 8 52zM248 282q8-34 0-52q12 20 8 52zM274 282q8-34 0-52q12 20 8 52zM300 282q8-34 0-52q12 20 8 52zM326 282q8-34 0-52q12 20 8 52z" fill="url(#fl)"/></g>
-    <rect x="186" y="282" width="150" height="46" rx="8" fill="#5b6575"/><g fill="#3d4553"><rect x="194" y="288" width="10" height="34" rx="3"/><rect x="220" y="288" width="10" height="34" rx="3"/><rect x="246" y="288" width="10" height="34" rx="3"/><rect x="272" y="288" width="10" height="34" rx="3"/><rect x="298" y="288" width="10" height="34" rx="3"/><rect x="324" y="288" width="10" height="34" rx="3"/></g></g>
-  <!-- bujías -->
-  <g id="P-buj" class="part"><rect x="340" y="262" width="7" height="44" rx="3" fill="#f2f2f2"/><rect x="352" y="262" width="7" height="44" rx="3" fill="#f2f2f2"/><path d="M343 306v26M355 306v26" stroke="#e33" stroke-width="2"/></g>
-  <!-- cuerpo de agua -->
-  <g id="L-water"><rect x="182" y="380" width="96" height="92" rx="12" fill="#3d4a5e" stroke="#56657c"/><path d="M200 472v40M260 472v40" stroke="#8a97a8" stroke-width="10" stroke-linecap="round"/>
-    <g id="P-mem" class="part"><circle cx="230" cy="426" r="30" fill="#151515"/><circle cx="230" cy="426" r="11" fill="#e8e8e8"/></g></g>
-  <!-- válvula de gas -->
-  <g id="L-gas"><rect x="292" y="392" width="56" height="72" rx="10" fill="url(#br)"/><path d="M320 464v48" stroke="#c9a24b" stroke-width="10" stroke-linecap="round"/>
-    <g id="P-pre" class="part"><rect x="306" y="372" width="28" height="22" rx="5" fill="url(#br)" stroke="#6b4c15"/><circle cx="320" cy="383" r="5" fill="#222"/></g></g>
-  <!-- microswitch + flowswitch -->
-  <g id="P-mic" class="part"><rect x="374" y="404" width="34" height="24" rx="4" fill="#202020"/><path d="M380 404l22-12" stroke="#bbb" stroke-width="3"/><path d="M386 428c0 18-20 18-30 22M398 428c0 22-30 22-44 30" fill="none" stroke="#e33" stroke-width="2"/></g>
-  <g id="P-flow" class="part"><rect x="120" y="408" width="44" height="30" rx="6" fill="#1d1d1d"/><rect x="112" y="414" width="10" height="18" rx="3" fill="url(#br)"/><rect x="162" y="414" width="10" height="18" rx="3" fill="url(#br)"/><rect x="138" y="396" width="8" height="14" rx="2" fill="url(#br)"/></g>
-  <g id="P-sel" class="part"><circle cx="208" cy="520" r="11" fill="none" stroke="#e33" stroke-width="5"/><circle cx="252" cy="520" r="11" fill="none" stroke="#111" stroke-width="5"/><circle cx="320" cy="522" r="11" fill="none" stroke="#e33" stroke-width="5"/></g>
-  <!-- etiquetas -->
-  <g id="labels" font-weight="700"></g>
-  <!-- carcasa -->
-  <g id="L-cover"><rect x="150" y="60" width="220" height="480" rx="26" fill="url(#cov)" stroke="#aab4c2"/><rect x="214" y="290" width="92" height="40" rx="12" fill="#1a2232"/><path d="M232 318q6-14 0-22q8 9 4 22zM252 318q6-14 0-22q8 9 4 22zM272 318q6-14 0-22q8 9 4 22z" fill="#4da8ff"/>
-    <circle cx="218" cy="470" r="20" fill="#e6e9ee" stroke="#9aa5b4" stroke-width="3"/><circle cx="302" cy="470" r="20" fill="#e6e9ee" stroke="#9aa5b4" stroke-width="3"/><path d="M218 456v14M302 456v14" stroke="#c43" stroke-width="4" stroke-linecap="round"/>
-    <text x="260" y="120" text-anchor="middle" fill="#7c8796" font-size="13" letter-spacing="3">GASFITERÍA LAGOS</text></g>
-</svg>
-      </div>
-    </div>
-  </section>
-
   <section id="tarifas">
     <div class="wrap">
       <div class="head split rv">
         <div style="display:flex;flex-direction:column;gap:18px"><span class="label">Tarifas</span><h2>Precios claros, sin sorpresas</h2></div>
-        <p class="lead"><b style="color:var(--fg)">¿Cuál le corresponde a tu calefón?</b> Si es nuevo o tiene menos de 5 años, una <b style="color:var(--fg)">preventiva</b>. Si tiene más de 5 años, una <b style="color:var(--blue)">profunda</b>, para cambiar las piezas que ya se gastaron.</p>
+        <p class="lead"><b style="color:var(--fg)">¿Cuál le corresponde a tu calefón?</b> Si no enciende o se apaga, una <b style="color:var(--fg)">reparación</b>. Si tiene más de 5 años, una <b style="color:var(--blue)">profunda</b>, para cambiar las piezas que ya se gastaron.</p>
       </div>
       <div class="quote rv" id="cotizador">
         <div class="q-left">
@@ -806,7 +755,7 @@ footer a{color:var(--muted)}
       </div>
       <div class="prices">
         <article class="price rv">
-          <span class="kind">Para fallas</span>
+          <span class="kind">Diagnóstico</span>
           <h3>Visita técnica</h3>
           <div class="amount"><sup>$</sup>20.000<small>VALOR TOTAL</small></div>
           <ul>
@@ -815,60 +764,56 @@ footer a{color:var(--muted)}
             <li><svg aria-hidden="true"><use href="#ok"/></svg>Definimos reparación o mantención</li>
             <li><svg aria-hidden="true"><use href="#ok"/></svg>Presupuesto cerrado antes de trabajar</li>
           </ul>
-          <p class="note">Si apruebas el servicio, los $20.000 se descuentan completos del total. Falla menor sin repuestos: pagas solo la visita.</p>
+          <p class="note">Si acepta el presupuesto, no se cobra la visita y solo paga el trabajo. Si decide no hacerlo, solo paga la visita.</p>
           <a class="btn btn-line" data-wa="Hola, quiero agendar una visita técnica para mi calefón." href="https://wa.me/56993992990" target="_blank" rel="noopener">Agendar visita técnica</a>
         </article>
         <article class="price rv">
-          <span class="kind">Limpieza sin repuestos</span>
-          <h3>Mantención preventiva</h3>
-          <span class="fit">Para calefones nuevos o de menos de 5 años</span>
-          <div class="duo">
-            <div><span>Tiro natural</span><b>$45.000</b></div>
-            <div><span>Tiro forzado</span><b>$55.000</b></div>
-            <small>VALOR TOTAL</small>
-          </div>
+          <span class="kind">Para fallas</span>
+          <h3>Mantención correctiva y reparación</h3>
+          <span class="fit">Para calefones que no encienden o se apagan solos</span>
+          <div class="amount"><sup>$</sup>40.000<small>VALOR TOTAL</small></div>
           <ul>
-            <li><svg aria-hidden="true"><use href="#ok"/></svg>Desarme completo del calefón</li>
-            <li><svg aria-hidden="true"><use href="#ok"/></svg>Limpieza de todos los componentes</li>
-            <li><svg aria-hidden="true"><use href="#ok"/></svg>Ajuste y pruebas de funcionamiento</li>
+            <li><svg aria-hidden="true"><use href="#ok"/></svg>Diagnóstico y solución de la falla</li>
+            <li><svg aria-hidden="true"><use href="#ok"/></svg>Limpieza y ajuste del sistema de encendido</li>
+            <li><svg aria-hidden="true"><use href="#ok"/></svg>Limpieza de polvo del equipo</li>
+            <li><svg aria-hidden="true"><use href="#ok"/></svg>Prueba de funcionamiento al terminar</li>
+            <li><svg aria-hidden="true"><use href="#ok"/></svg>Tiempo: 1 a 1 hora y media</li>
             <li><svg aria-hidden="true"><use href="#ok"/></svg>Garantía 3 meses por escrito</li>
           </ul>
-          <p class="note">No incluye repuestos. Si alguna pieza necesita cambio, te damos el precio antes y solo se cambia con tu aprobación.</p>
-          <a class="btn btn-line" data-wa="Hola, quiero agendar una mantención preventiva para mi calefón." href="https://wa.me/56993992990" target="_blank" rel="noopener">Agendar preventiva</a>
+          <p class="note">Los repuestos se cobran aparte. Te damos el precio antes y solo se cambian con tu aprobación.</p>
+          <a class="btn btn-line" data-wa="Hola, mi calefón tiene una falla y quiero agendar una reparación." href="https://wa.me/56993992990" target="_blank" rel="noopener">Agendar reparación</a>
         </article>
         <article class="price hot rv">
           <span class="ribbon">MÁS PEDIDA</span>
           <span class="kind">Con kit de desgaste</span>
           <h3>Mantención profunda</h3>
           <span class="fit hot">Para calefones de más de 5 años</span>
-          <div class="duo">
-            <div><span>Tiro natural</span><b>$60.000</b></div>
-            <div><span>Tiro forzado</span><b>$70.000</b></div>
-            <small>VALOR TOTAL</small>
-          </div>
+          <div class="amount"><sup>$</sup>65.000<small>VALOR TOTAL</small></div>
           <ul>
-            <li><svg aria-hidden="true"><use href="#ok"/></svg>Todo lo de la preventiva</li>
-            <li class="kit-li"><span class="kit-pics"><img src="img/kit1.jpg" alt="Kit de repuestos de desgaste"><img src="img/kit2.jpg" alt="Flowswitch"></span><span><b>KIT DE REPUESTOS INCLUIDO*</b>Membrana, sellos, microswitch, prensaestopa y más piezas nuevas</span></li>
-            <li><svg aria-hidden="true"><use href="#ok"/></svg>Inspección pieza por pieza</li>
+            <li><svg aria-hidden="true"><use href="#ok"/></svg>Desarme completo, pieza por pieza</li>
+            <li class="kit-li"><span class="kit-pics"><img src="img/kit1.jpg" alt="Kit de repuestos de desgaste"><img src="img/kit2.jpg" alt="Repuestos de la válvula de agua"></span><span><b>KIT DE REPUESTOS INCLUIDO*</b>Membrana, prensaestopa, estabilizador de caudal y cambio preventivo de microswitch</span></li>
+            <li><svg aria-hidden="true"><use href="#ok"/></svg>Limpieza de quemador y prueba final</li>
+            <li><svg aria-hidden="true"><use href="#ok"/></svg>Tiempo: 2 a 2 horas y media</li>
             <li><svg aria-hidden="true"><use href="#ok"/></svg>Informe técnico del trabajo</li>
             <li><svg aria-hidden="true"><use href="#ok"/></svg>Garantía 3 meses por escrito</li>
           </ul>
+          <p class="note">Otros repuestos (caja de pilas, módulo de encendido, bujías) solo se reemplazan si presentan falla o deterioro, y se cobran aparte.</p>
           <a class="btn btn-wa" data-wa="Hola, quiero agendar una mantención profunda para mi calefón." href="https://wa.me/56993992990" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar profunda</a>
         </article>
       </div>
       <div class="kitband rv">
         <div class="kb-pics">
           <img src="img/kit1.jpg" alt="Repuestos del kit de desgaste" loading="lazy">
-          <img src="img/kit2.jpg" alt="Flowswitch" loading="lazy">
+          <img src="img/kit2.jpg" alt="Repuestos de la válvula de agua" loading="lazy">
         </div>
         <div class="kb-txt">
           <span class="kb-tag">Incluido en la mantención profunda</span>
           <h3>Kit de repuestos de desgaste</h3>
-          <div class="kb-parts"><span>Membrana</span><span>Microswitch</span><span>Estabilizador de caudal</span><span>Prensaestopa</span><span>Sellos de agua y gas</span><span>Bujías</span></div>
+          <div class="kb-parts"><span>Membrana</span><span>Prensaestopa</span><span>Estabilizador de caudal</span><span>Microswitch</span></div>
           <small>*Según compatibilidad del modelo.</small>
         </div>
       </div>
-      <p class="fine">*Kit según compatibilidad del modelo. Repuestos mayores o especiales se cotizan aparte y se cambian solo con tu aprobación.</p>
+      <p class="fine">*Kit según compatibilidad del modelo. Otros repuestos solo se cambian si presentan falla o deterioro, se cotizan aparte y se cambian con tu aprobación.</p>
       <div class="gband rv">
         <div class="gb-main"><div class="mini-seal"><svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="circ2" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs><text><textPath href="#circ2">GARANTÍA ESCRITA · INSTALADOR SEC · GARANTÍA ESCRITA · </textPath></text></svg><b>3</b></div><span>MESES DE GARANTÍA<br>POR ESCRITO</span></div>
         <ul>
@@ -878,14 +823,68 @@ footer a{color:var(--muted)}
         </ul>
         <details>
           <summary>Ver condiciones de la garantía</summary>
-          <p><b>Cubre:</b> defectos del trabajo realizado y repuestos que instalamos; si la falla está cubierta, la corregimos sin costo. <b>No cubre:</b> presión o caudal de la red, red domiciliaria, trabajos de terceros ni fallas ajenas a nuestro trabajo. <b>Cómo pedirla:</b> escríbenos por WhatsApp con la fecha del servicio, el equipo y la falla. Vigente desde la fecha del servicio. Esta garantía comercial no limita los derechos del consumidor.</p>
+          <p><b>Cubre:</b> defectos del trabajo realizado y repuestos que instalamos; si la falla está cubierta, la corregimos sin costo. <b>No cubre:</b> pilas, falta de gas o interruptor apagado, presión o caudal de la red, red domiciliaria, trabajos de terceros ni fallas ajenas a nuestro trabajo. <b>Cómo pedirla:</b> escríbenos por WhatsApp con la fecha del servicio, el equipo y la falla. Vigente desde la fecha del servicio. Esta garantía comercial no limita los derechos del consumidor.</p>
         </details>
+      </div>
+      <div class="head rv" style="margin:72px 0 32px"><span class="label">Otros servicios</span><h2>Instalación, cambio y conversión</h2><p class="lead">Trabajos con gas realizados por instalador autorizado SEC Clase 3. Envíanos fotos por WhatsApp y te confirmamos el valor final.</p></div>
+      <div class="prices">
+        <article class="price rv">
+          <span class="kind">Calefón nuevo</span>
+          <h3>Instalación desde cero</h3>
+          <div class="amount"><small style="margin:0 8px .7rem 0">DESDE</small><sup>$</sup>100.000<small>MANO DE OBRA</small></div>
+          <ul>
+            <li><svg aria-hidden="true"><use href="#ok"/></svg>Instalación de calefón nuevo</li>
+            <li><svg aria-hidden="true"><use href="#ok"/></svg>Conexión de agua y gas</li>
+            <li><svg aria-hidden="true"><use href="#ok"/></svg>Prueba de fugas y encendido</li>
+            <li><svg aria-hidden="true"><use href="#ok"/></svg>Trabajo según normativa SEC</li>
+          </ul>
+          <a class="btn btn-line" data-wa="Hola, quiero cotizar la instalación de un calefón desde cero." href="https://wa.me/56993992990" target="_blank" rel="noopener">Cotizar instalación</a>
+        </article>
+        <article class="price rv">
+          <span class="kind">Reemplazo</span>
+          <h3>Cambio de calefón</h3>
+          <div class="amount"><sup>$</sup>65.000<small>MANO DE OBRA</small></div>
+          <ul>
+            <li><svg aria-hidden="true"><use href="#ok"/></svg>Retiro del calefón antiguo</li>
+            <li><svg aria-hidden="true"><use href="#ok"/></svg>Instalación del equipo nuevo</li>
+            <li><svg aria-hidden="true"><use href="#ok"/></svg>Prueba de fugas y encendido</li>
+            <li><svg aria-hidden="true"><use href="#ok"/></svg>Te asesoramos para elegir el equipo</li>
+          </ul>
+          <p class="note">Repuestos como fittings, si son necesarios, se cobran aparte y con tu aprobación.</p>
+          <a class="btn btn-line" data-wa="Hola, quiero cotizar el cambio de mi calefón." href="https://wa.me/56993992990" target="_blank" rel="noopener">Cotizar cambio</a>
+        </article>
+        <article class="price rv">
+          <span class="kind">Tipo de gas</span>
+          <h3>Conversión de gas</h3>
+          <div class="amount"><sup>$</sup>50.000<small>MANO DE OBRA</small></div>
+          <ul>
+            <li><svg aria-hidden="true"><use href="#ok"/></svg>Cambio entre gas de cañería y gas licuado (balón)</li>
+            <li><svg aria-hidden="true"><use href="#ok"/></svg>Ajuste del calefón al nuevo gas</li>
+            <li><svg aria-hidden="true"><use href="#ok"/></svg>Prueba de fugas incluida</li>
+            <li><svg aria-hidden="true"><use href="#ok"/></svg>Según compatibilidad del modelo</li>
+          </ul>
+          <a class="btn btn-line" data-wa="Hola, quiero cotizar la conversión de gas de mi calefón." href="https://wa.me/56993992990" target="_blank" rel="noopener">Cotizar conversión</a>
+        </article>
       </div>
     </div>
   </section>
 
 
 
+
+  <section id="otros" style="padding-top:24px">
+    <div class="wrap">
+      <div class="head split rv">
+        <div style="display:flex;flex-direction:column;gap:18px"><span class="label">También atendemos</span><h2>Estufas y cocinas a gas</h2></div>
+        <p class="lead">Mismo técnico autorizado SEC, misma garantía. Mira precios y agenda en cada servicio.</p>
+      </div>
+      <div class="prices">
+        <a class="price rv" href="estufas.html" style="text-decoration:none;color:var(--fg)"><span class="kind">Desde $35.000</span><h3>Estufas a gas</h3><p style="color:var(--muted)">Mantención a domicilio o en taller.</p><span class="btn btn-line">Ver estufas →</span></a>
+        <a class="price rv" href="cocinas.html" style="text-decoration:none;color:var(--fg)"><span class="kind">$40.000 valor total</span><h3>Cocinas a gas</h3><p style="color:var(--muted)">Limpieza de quemadores.</p><span class="btn btn-line">Ver cocinas →</span></a>
+        <a class="price rv" href="cocinas-industriales.html" style="text-decoration:none;color:var(--fg)"><span class="kind">A cotizar</span><h3>Cocinas industriales</h3><p style="color:var(--muted)">Restaurantes, locales y casinos.</p><span class="btn btn-line">Ver industriales →</span></a>
+      </div>
+    </div>
+  </section>
 
   <section id="trabajos">
     <div class="wrap">
@@ -929,24 +928,10 @@ footer a{color:var(--muted)}
         <ul class="map-list"><li>Concepción</li><li>Talcahuano</li><li>Hualpén</li><li>San Pedro de la Paz</li><li>Chiguayante</li></ul>
         <a class="btn btn-wa" data-wa="Hola, ¿llegan a mi sector? Estoy en " href="https://wa.me/56993992990" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Consultar mi sector</a>
       </div>
-      <svg class="map-svg" viewBox="0 0 600 440" role="img" aria-label="Mapa ilustrativo del Gran Concepción con las comunas que atendemos">
-        <defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#12213b" stroke-width="1"/></pattern></defs>
-        <rect width="600" height="440" fill="url(#grid)"/>
-        <path d="M0 0h120c-10 30 30 50 20 80s-60 20-50 60 40 30 30 70-40 40-30 80 30 40 20 90-30 40-30 60H0z" fill="#0d2a4a"/>
-        <path d="M120 0c-10 30 30 50 20 80s-60 20-50 60 40 30 30 70-40 40-30 80 30 40 20 90-30 40-30 60" fill="none" stroke="#1f5b8f" stroke-width="2"/>
-        <text x="30" y="230" fill="#2f6aa0" font-family="var(--mono)" font-size="12" letter-spacing="3" transform="rotate(-90 30 230)">OCÉANO PACÍFICO</text>
-        <path d="M600 372C500 352 430 352 360 318S220 262 108 262" fill="none" stroke="#1d5f99" stroke-width="16" stroke-linecap="round" opacity=".85"/>
-        <text x="455" y="384" fill="#3d82c0" font-family="var(--mono)" font-size="11" letter-spacing="2">RÍO BIOBÍO</text>
-        <circle cx="300" cy="230" r="190" fill="none" stroke="#2b4168" stroke-dasharray="6 8"/>
-        <g font-family="var(--body)" font-weight="700" font-size="15" fill="#EEF1F6">
-          <g class="pin" style="transition-delay:.05s"><circle class="ring" cx="182" cy="92" r="10" fill="none" stroke="#FF5D4D" stroke-width="2"/><path d="M182 92c-12-14-12-30 0-30s12 16 0 30z" fill="#FF5D4D"/><circle cx="182" cy="74" r="4" fill="#fff"/><text x="198" y="80">Talcahuano</text></g>
-          <g class="pin" style="transition-delay:.2s"><circle class="ring" cx="196" cy="190" r="10" fill="none" stroke="#FF5D4D" stroke-width="2"/><path d="M196 190c-12-14-12-30 0-30s12 16 0 30z" fill="#FF5D4D"/><circle cx="196" cy="172" r="4" fill="#fff"/><text x="212" y="178">Hualpén</text></g>
-          <g class="pin" style="transition-delay:.35s"><circle class="ring" cx="322" cy="214" r="12" fill="none" stroke="#FF5D4D" stroke-width="2"/><path d="M322 214c-14-16-14-34 0-34s14 18 0 34z" fill="#FF5D4D"/><circle cx="322" cy="194" r="5" fill="#fff"/><text x="340" y="200" font-size="17">Concepción</text></g>
-          <g class="pin" style="transition-delay:.5s"><circle class="ring" cx="232" cy="322" r="10" fill="none" stroke="#FF5D4D" stroke-width="2"/><path d="M232 322c-12-14-12-30 0-30s12 16 0 30z" fill="#FF5D4D"/><circle cx="232" cy="304" r="4" fill="#fff"/><text x="174" y="350">San Pedro de la Paz</text></g>
-          <g class="pin" style="transition-delay:.65s"><circle class="ring" cx="430" cy="296" r="10" fill="none" stroke="#FF5D4D" stroke-width="2"/><path d="M430 296c-12-14-12-30 0-30s12 16 0 30z" fill="#FF5D4D"/><circle cx="430" cy="278" r="4" fill="#fff"/><text x="446" y="284">Chiguayante</text></g>
-        </g>
-        <text x="584" y="428" text-anchor="end" fill="#3a4e6e" font-family="var(--mono)" font-size="10">MAPA ILUSTRATIVO</text>
-      </svg>
+      <div class="map-real">
+        <a class="map-fallback" href="https://maps.google.com/?q=Hualp%C3%A9n%2C%20Biob%C3%ADo%2C%20Chile" target="_blank" rel="noopener">📍 Ver mapa de cobertura en Google Maps</a>
+        <iframe title="Mapa del Gran Concepción: Concepción, Talcahuano, Hualpén, San Pedro de la Paz y Chiguayante" src="https://maps.google.com/maps?q=Hualp%C3%A9n%2C%20Biob%C3%ADo%2C%20Chile&amp;z=11&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
     </div>
   </section>
 
@@ -966,10 +951,12 @@ footer a{color:var(--muted)}
         <div class="field full">
           <span class="lab">Servicio <i>*</i></span>
           <div class="seg" role="radiogroup" aria-label="Servicio">
-            <input type="radio" name="svc" id="svc1" value="Visita técnica (falla)"><label for="svc1">Tengo una falla</label>
-            <input type="radio" name="svc" id="svc2" value="Mantención preventiva"><label for="svc2">Mantención preventiva</label>
+            <input type="radio" name="svc" id="svc1" value="Reparación (tiene una falla)"><label for="svc1">Tengo una falla</label>
+            <input type="radio" name="svc" id="svc2" value="Visita técnica"><label for="svc2">Visita técnica</label>
             <input type="radio" name="svc" id="svc4" value="Mantención profunda"><label for="svc4">Mantención profunda</label>
             <input type="radio" name="svc" id="svc3" value="Cambio de calefón"><label for="svc3">Cambio de calefón</label>
+            <input type="radio" name="svc" id="svc5" value="Instalación desde cero"><label for="svc5">Instalación desde cero</label>
+            <input type="radio" name="svc" id="svc6" value="Conversión de gas"><label for="svc6">Conversión de gas</label>
           </div>
         </div>
         <div class="field">
@@ -1012,7 +999,7 @@ footer a{color:var(--muted)}
         </div>
         <div class="field full">
           <label for="b-note">¿Qué le pasa al calefón?</label>
-          <textarea id="b-note" placeholder="Ej: se apaga solo cuando me ducho"></textarea>
+          <textarea id="b-note" placeholder="Ej: no enciende, se apaga solo, sale poca agua caliente, gotea…"></textarea>
         </div>
           </div>
         </details>
@@ -1030,8 +1017,11 @@ footer a{color:var(--muted)}
     <div class="wrap">
       <div class="head rv"><span class="label">Preguntas frecuentes</span><h2>Lo que más nos preguntan</h2></div>
       <div class="faq rv">
-        <details><summary>¿Cada cuánto hay que hacerle mantención?<i aria-hidden="true"></i></summary><p>Recomendamos una mantención preventiva cada año y una mantención profunda cada 5 años, con cambio del kit completo de repuestos de desgaste. Así se detectan a tiempo fallas como un encendido retardado o un módulo que empieza a fallar.</p></details>
+        <details><summary>Mi calefón no enciende, ¿qué reviso antes?<i aria-hidden="true"></i></summary><p>Muchas veces se soluciona en un minuto: revisa que el interruptor esté encendido, que la perilla del agua (la de la derecha) esté girada completamente hacia la derecha, pruébalo con pilas nuevas y confirma que al balón le quede gas. Si revisaste todo y sigue sin encender, escríbenos.</p></details>
+        <details><summary>¿Qué diferencia hay entre la reparación y la profunda?<i aria-hidden="true"></i></summary><p>La reparación soluciona una falla puntual: encendido, contactos o repuestos menores. La profunda incluye el desarme completo del equipo y el cambio del kit de repuestos de desgaste de la válvula de agua, por eso toma más tiempo.</p></details>
+        <details><summary>¿Cada cuánto hay que hacerle mantención profunda?<i aria-hidden="true"></i></summary><p>La recomendamos si tu calefón tiene más de 5 años o nunca se le ha hecho una mantención completa.</p></details>
         <details><summary>¿La visita técnica se paga aparte?<i aria-hidden="true"></i></summary><p>La visita cuesta $20.000. Si apruebas la reparación o mantención, se descuenta completa del total. Si es una falla menor sin repuestos, pagas solo la visita.</p></details>
+        <details><summary>¿El precio puede cambiar en terreno?<i aria-hidden="true"></i></summary><p>El valor final se confirma en terreno según el diagnóstico, siempre antes de comenzar el trabajo y con tu aprobación.</p></details>
         <details><summary>¿Qué hago si huele a gas?<i aria-hidden="true"></i></summary><p>Cierra la llave del gas, abre las ventanas, no enciendas luces ni artefactos y sal del lugar. Luego llama a un técnico autorizado.</p></details>
         <details><summary>¿A qué comunas van?<i aria-hidden="true"></i></summary><p>Concepción, Talcahuano, Hualpén, San Pedro de la Paz, Chiguayante y alrededores. Escríbenos tu sector y coordinamos la visita.</p></details>
       </div>
@@ -1047,7 +1037,7 @@ footer a{color:var(--muted)}
   </div>
 </footer>
 
-<div class="mbar" id="mbar"><div><small>MANTENCIÓN PROFUNDA</small><b>$60.000<em>valor total</em></b></div><a class="btn btn-wa" data-wa="Hola, quiero agendar una mantención profunda para mi calefón." href="https://wa.me/56993992990" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar</a></div>
+<div class="mbar" id="mbar"><div><small>MANTENCIÓN PROFUNDA</small><b>$65.000<em>valor total</em></b></div><a class="btn btn-wa" data-wa="Hola, quiero agendar una mantención profunda para mi calefón." href="https://wa.me/56993992990" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar</a></div>
 <a class="float" data-wa href="https://wa.me/56993992990" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a>
 
 <script>
@@ -1164,21 +1154,23 @@ footer a{color:var(--muted)}
   function fmt(n){return '$'+n.toLocaleString('es-CL')}
   function anim(to,txt){ cancelAnimationFrame(raf); var from=shown,t0=null;
     function step(t){ if(t0===null)t0=t; var k=Math.min(1,(t-t0)/600); k=1-Math.pow(1-k,3); shown=Math.round(from+(to-from)*k);
-      $('q-price').innerHTML=(txt?txt.replace('{n}',fmt(shown)):fmt(shown))+'<small>VALOR TOTAL</small>'; if(k<1)raf=requestAnimationFrame(step);} raf=requestAnimationFrame(step); }
+      $('q-price').innerHTML=fmt(shown)+'<small>'+(txt||'VALOR TOTAL')+'</small>'; if(k<1)raf=requestAnimationFrame(step);} raf=requestAnimationFrame(step); }
   function upd(){
     if(!st.tiro||!st.anos||!st.nec) return;
     var tiroTxt={n:'con pilas (tiro natural)',f:'con enchufe (tiro forzado)',x:'(no sé el tipo)'}[st.tiro];
     var anosTxt={m:'menos de 5 años',M:'más de 5 años',x:'no sé cuántos años'}[st.anos];
-    var svc,title,text,price,range='';
-    if(st.nec==='falla'){ svc='Visita técnica'; title='Visita técnica'; price=20000;
-      text='Revisamos el calefón y te decimos exactamente qué tiene. Si es una falla menor, la solucionamos en la misma visita. Si haces la reparación con nosotros, se descuenta del total.'+(st.anos!=='m'?' Como tu calefón tiene más años, en la misma visita podemos hacer la mantención profunda.':''); }
-    else if(st.anos==='m'){ svc='Mantención preventiva'; title='Mantención preventiva'; price=st.tiro==='f'?55000:45000; if(st.tiro==='x')range='$45.000 – $55.000';
-      text='Desarme completo, limpieza de todos los componentes, ajuste y pruebas. Garantía escrita de 3 meses.'; }
-    else { svc='Mantención profunda'; title='Mantención profunda'; price=st.tiro==='f'?70000:60000; if(st.tiro==='x')range='$60.000 – $70.000';
-      text=(st.anos==='x'?'Si no sabes cuántos años tiene o si alguna vez le cambiaron piezas, lo más seguro es la profunda. ':'')+'Todo lo de la preventiva más el kit de repuestos nuevos: membrana, sellos, microswitch, prensaestopa y más.'; }
+    var svc,title,text,price,small='VALOR TOTAL';
+    if(st.nec==='falla' && st.anos==='m'){ svc='Reparación'; title='Mantención correctiva y reparación'; price=40000;
+      text='Antes de agendar, revisa interruptor, perilla del agua, pilas y gas. Si sigue sin encender, encontramos la falla y la reparamos en la misma visita.'; }
+    else if(st.nec==='falla'){ svc='Reparación'; title='Mantención correctiva y reparación'; price=40000;
+      text='Encontramos la falla y la reparamos en la misma visita. Como tu calefón tiene más años, te recomendamos evaluar la mantención profunda ($65.000 con repuestos incluidos).'; }
+    else if(st.anos==='m'){ svc='Visita técnica'; title='Visita técnica'; price=20000;
+      text='Si tu calefón tiene menos de 5 años y funciona bien, revisamos su estado y te decimos si necesita algo. Si haces un trabajo con nosotros, la visita se descuenta del total.'; }
+    else { svc='Mantención profunda'; title='Mantención profunda'; price=65000;
+      text=(st.anos==='x'?'Si no sabes cuántos años tiene o si nunca le cambiaron piezas, lo más seguro es la profunda. ':'')+'Desarme completo con kit de repuestos nuevo: membrana, prensaestopa, estabilizador de caudal y microswitch.'; }
     $('q-tag').textContent= st.nec==='falla'?'TE CORRESPONDE':'RECOMENDADA PARA TU CALEFÓN';
     $('q-title').textContent=title;
-    if(range){ cancelAnimationFrame(raf); shown=0; $('q-price').innerHTML=range+'<small>VALOR TOTAL · SEGÚN TIPO DE CALEFÓN</small>'; } else anim(price);
+    anim(price,small);
     $('q-text').textContent=text; $('q-text').classList.remove('q-empty');
     var msg='Hola, quiero agendar: '+svc+'. Mi calefón es '+tiroTxt+' y tiene '+anosTxt+'.';
     var b=$('q-btn'); b.style.display=''; b.href='https://wa.me/56993992990?text='+encodeURIComponent(msg);
@@ -1186,49 +1178,6 @@ footer a{color:var(--muted)}
   }
   box.querySelectorAll('.q-opts').forEach(function(g){ g.querySelectorAll('button').forEach(function(btn){ btn.addEventListener('click',function(){
     g.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===btn)}); st[g.dataset.q]=btn.dataset.v; upd(); }); }); });
-})();
-
-/* v2: calefón por dentro (scroll) */
-(function(){
-  var sec=document.getElementById('por-dentro'); if(!sec) return;
-  var svg=document.getElementById('in-svg'), steps=[].slice.call(document.querySelectorAll('#in-steps li')), bar=document.getElementById('in-bar');
-  var G=function(id){return svg.getElementById?svg.getElementById(id):document.getElementById(id)};
-  var L={cover:G('L-cover'),hx:G('L-hx'),burn:G('L-burn'),water:G('L-water'),gas:G('L-gas'),soot:G('soot'),flames:G('flames')};
-  var P=['P-mem','P-mic','P-flow','P-pre','P-sel','P-buj'].map(G);
-  var NAMES={'P-mem':['Membrana',230,426,'L',490],'P-mic':['Microswitch',391,416,'R',450],'P-flow':['Flowswitch',142,423,'L',370],'P-pre':['Prensaestopa',320,383,'R',345],'P-sel':['Sellos',230,520,'L',590],'P-buj':['Bujías',350,284,'R',230]};
-  var lab=G('labels'), NS='http://www.w3.org/2000/svg', labEls={};
-  Object.keys(NAMES).forEach(function(k){ var n=NAMES[k], g=document.createElementNS(NS,'g'); g.setAttribute('opacity','0');
-    g.innerHTML='<line stroke="#FF7A1A" stroke-width="1.5" stroke-dasharray="3 3"/><rect rx="6" fill="#FF7A1A"/><text fill="#1a0b00" font-size="12">'+n[0].toUpperCase()+' · NUEVO</text>'; lab.appendChild(g); labEls[k]=g; });
-  var cl=function(v){return Math.max(0,Math.min(1,v))}, ease=function(t){return t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2};
-  var off={hx:[0,-60],burn:[0,-6],water:[-70,40],gas:[70,40],'P-mem':[-70,40],'P-pre':[70,30],'P-mic':[95,10],'P-flow':[-95,0],'P-sel':[0,60],'P-buj':[80,-24]};
-  function tf(el,dx,dy,s){ el.setAttribute('transform','translate('+dx+' '+dy+')'+(s?' scale('+s+')':'')); }
-  function frame(){
-    var r=sec.getBoundingClientRect(), tot=sec.offsetHeight-innerHeight, p=cl(-r.top/tot);
-    if(r.bottom<0||r.top>innerHeight) return;
-    bar.style.width=(p*100)+'%';
-    var idx=Math.min(4,Math.floor(p*5)); steps.forEach(function(li,i){ li.classList.toggle('on',i===idx); li.classList.toggle('done',i<idx); });
-    var a=ease(cl(p/0.2));             // carcasa
-    var cb=ease(cl((p-.9)/.1)); tf(L.cover, 0, -40*a*(1-cb)); L.cover.setAttribute('opacity',Math.max(1-a,cb).toFixed(3));
-    var e=ease(cl((p-.15)/.25));        // explosión
-    var back=ease(cl((p-.84)/.16));     // armado
-    var k=e*(1-back);
-    tf(L.hx,off.hx[0]*k,off.hx[1]*k); tf(L.burn,0,off.burn[1]*k); tf(L.water,off.water[0]*k,off.water[1]*k); tf(L.gas,off.gas[0]*k,off.gas[1]*k);
-    var c=ease(cl((p-.4)/.18));         // limpieza
-    L.soot.setAttribute('opacity',(.75*(1-c)).toFixed(3));
-    L.flames.setAttribute('opacity',(0.25+0.75*Math.max(c*0.3,back)).toFixed(3));
-    var kitP=cl((p-.6)/.22);            // kit
-    P.forEach(function(el,i){ var id=el.id, o=off[id]||[0,0], pop=ease(cl(kitP*6-i)), kk=Math.max(k, 0);
-      var ex=(id==='P-mem'?off.water[0]:id==='P-pre'?off.gas[0]:0)*k, ey=(id==='P-mem'?off.water[1]:id==='P-pre'?off.gas[1]:0)*k;
-      var ox=(id==='P-mem'||id==='P-pre')?ex:o[0]*k, oy=(id==='P-mem'||id==='P-pre')?ey:o[1]*k;
-      tf(el,ox,oy); el.setAttribute('filter', pop>0.5&&back<.5?'url(#glow)':'');
-      var n=NAMES[id], g=labEls[id], la=pop*(1-back); g.setAttribute('opacity',la.toFixed(3));
-      var px=n[1]+ox, py=n[2]+oy, ly=n[4]; var tw=n[0].length*8.6+78, rx=n[3]==='L'?-74:594-tw;
-      var ln=g.children[0], rc=g.children[1], tx=g.children[2];
-      ln.setAttribute('x1',px); ln.setAttribute('y1',py); ln.setAttribute('x2',n[3]==='L'?rx+tw:rx); ln.setAttribute('y2',ly-12);
-      rc.setAttribute('x',rx); rc.setAttribute('y',ly-26); rc.setAttribute('width',tw); rc.setAttribute('height',28); tx.setAttribute('x',rx+11); tx.setAttribute('y',ly-7);
-    });
-  }
-  addEventListener('scroll',function(){requestAnimationFrame(frame)},{passive:true}); addEventListener('resize',frame); frame();
 })();
 
 /* v2: mapa, barra móvil, reseñas en movimiento, botones magnéticos */
