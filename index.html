@@ -646,6 +646,35 @@ footer a{color:var(--muted)}
 .ho-mini .vt{font:700 .62rem/1 var(--mono);letter-spacing:.1em;color:var(--blue2);font-style:normal;margin-top:4px}
 .map-fallback{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;color:var(--blue2);font-weight:700;text-decoration:none;background:radial-gradient(circle at 50% 50%,rgba(77,168,255,.15),transparent 60%),#081224}
 .map-real iframe{z-index:1}
+/* redes sociales */
+.social{text-align:center;overflow:hidden}
+.social::before{content:"";position:absolute;left:50%;top:40%;width:900px;height:600px;translate:-50% -50%;background:radial-gradient(circle,rgba(77,168,255,.16),transparent 60%);pointer-events:none}
+.social .wrap{position:relative}
+.social .head{align-items:center}
+.social .lead{margin-inline:auto}
+.soc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:8px}
+.soc{--c1:#fff;--c2:#fff;position:relative;display:flex;flex-direction:column;align-items:center;gap:14px;padding:34px 22px 28px;border-radius:24px;text-decoration:none;color:var(--fg);background:rgba(15,26,46,.6);border:1px solid var(--line2);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);overflow:hidden;transition:transform .4s var(--ease),border-color .4s,box-shadow .4s}
+.soc::before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,var(--c1),var(--c2));opacity:0;transition:opacity .45s var(--ease)}
+.soc>*{position:relative}
+.soc>div{display:flex;flex-direction:column;align-items:center;gap:6px}
+.soc .ico{width:76px;height:76px;border-radius:22px;display:grid;place-items:center;background:linear-gradient(135deg,var(--c1),var(--c2));box-shadow:0 14px 34px -12px var(--c1);transition:transform .45s var(--ease),background .45s}
+.soc .ico svg{width:40px;height:40px;fill:#fff}
+.soc b{font:800 1.6rem/1 var(--display);text-transform:uppercase;letter-spacing:.03em}
+.soc span{font:600 .9rem/1.3 var(--mono);color:var(--muted)}
+.soc em{font-style:normal;font-weight:700;font-size:.92rem;padding:10px 18px;border-radius:999px;border:1px solid var(--line2);transition:all .35s}
+.soc:hover{transform:translateY(-8px);border-color:transparent;box-shadow:0 30px 60px -25px var(--c1)}
+.soc:hover::before{opacity:.92}
+.soc:hover .ico{transform:scale(1.08) rotate(-6deg);background:rgba(255,255,255,.18)}
+.soc:hover span{color:rgba(255,255,255,.85)}
+.soc:hover em{background:#fff;color:#0A1222;border-color:#fff}
+.soc.ig{--c1:#F58529;--c2:#DD2A7B}
+.soc.ig .ico{background:linear-gradient(45deg,#FEDA75,#FA7E1E,#D62976,#962FBF,#4F5BD5)}
+.soc.ig::before{background:linear-gradient(45deg,#FA7E1E,#D62976,#962FBF,#4F5BD5)}
+.soc.fb{--c1:#1877F2;--c2:#0A5BD3}
+.soc.tt{--c1:#25F4EE;--c2:#FE2C55}
+.soc.tt .ico{background:#000;box-shadow:-4px -4px 0 -1px #25F4EE inset,4px 4px 0 -1px #FE2C55 inset,0 14px 34px -12px #FE2C55}
+.soc.tt::before{background:linear-gradient(135deg,#111 0%,#111 40%,#FE2C55 140%)}
+@media (max-width:760px){.soc-grid{grid-template-columns:1fr}.soc{flex-direction:row;text-align:left;padding:18px 20px;gap:16px}.soc .ico{width:58px;height:58px;border-radius:18px;flex:none}.soc .ico svg{width:30px;height:30px}.soc>div{display:flex;flex-direction:column;gap:6px;flex:1;align-items:flex-start}.soc em{display:none}}
 </style>
 <style>.top{background:#07101eee;backdrop-filter:blur(16px)}.nav{gap:clamp(12px,1.6vw,26px)}.nav a,.brand,.top .btn{white-space:nowrap}html{scroll-padding-top:90px}@media(max-width:1080px){.top .nav{display:none}}</style><style>
 .hero{background:radial-gradient(ellipse at 78% 46%,#123659aa,transparent 56%),linear-gradient(125deg,#060b15,#08192c);padding-block:132px 66px}
@@ -1049,6 +1078,27 @@ footer a{color:var(--muted)}
         <details><summary>¿El precio puede cambiar en terreno?<i aria-hidden="true"></i></summary><p>El valor final se confirma en terreno según el diagnóstico, siempre antes de comenzar el trabajo y con tu aprobación.</p></details>
         <details><summary>¿Qué hago si huele a gas?<i aria-hidden="true"></i></summary><p>Cierra la llave del gas, abre las ventanas, no enciendas luces ni artefactos y sal del lugar. Luego llama a un técnico autorizado.</p></details>
         <details><summary>¿A qué comunas van?<i aria-hidden="true"></i></summary><p>Concepción, Talcahuano, Hualpén, San Pedro de la Paz, Chiguayante y alrededores. Escríbenos tu sector y coordinamos la visita.</p></details>
+      </div>
+    </div>
+  </section>
+
+<!-- REDES SOCIALES -->
+  <section id="redes" class="social">
+    <div class="wrap">
+      <div class="head rv"><span class="label">Síguenos</span><h2>Conoce nuestras redes sociales</h2><p class="lead">Trabajos reales, consejos para tu calefón y novedades. Síguenos y conócenos un poco más.</p></div>
+      <div class="soc-grid">
+        <a class="soc ig rv" href="https://www.instagram.com/gasfiterialagos" target="_blank" rel="noopener" aria-label="Instagram de Gasfitería Lagos">
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#fff" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="#fff" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3"/></svg></span>
+          <div><b>Instagram</b><span>@gasfiterialagos</span></div><em>Seguir</em>
+        </a>
+        <a class="soc fb rv d1" href="https://www.facebook.com/profile.php?id=61551989211386" target="_blank" rel="noopener" aria-label="Facebook de Gasfitería Lagos">
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21.9v-8.2h2.8l.4-3.2h-3.2V8.4c0-.9.3-1.6 1.6-1.6h1.7V4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.2h2.8v8.2h3.4z"/></svg></span>
+          <div><b>Facebook</b><span>Gasfitería Lagos</span></div><em>Ver página</em>
+        </a>
+        <a class="soc tt rv d2" href="https://www.tiktok.com/@gasfiterialagos" target="_blank" rel="noopener" aria-label="TikTok de Gasfitería Lagos">
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 3c.3 2.2 1.6 3.8 3.9 4v3c-1.4.1-2.7-.3-3.9-1.1v5.7c0 3.5-2.9 6.3-6.4 6.1-3-.2-5.4-2.6-5.5-5.6-.2-3.5 2.6-6.4 6.1-6.4.3 0 .6 0 .9.1v3.1c-.3-.1-.6-.2-.9-.2-1.6 0-2.9 1.4-2.8 3 .1 1.4 1.2 2.6 2.7 2.7 1.7.1 3-1.2 3-2.9V3h2.9z"/></svg></span>
+          <div><b>TikTok</b><span>@gasfiterialagos</span></div><em>Ver videos</em>
+        </a>
       </div>
     </div>
   </section>
