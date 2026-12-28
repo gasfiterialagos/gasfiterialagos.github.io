@@ -701,6 +701,37 @@ footer a{color:var(--muted)}
 #trabajos{background:#edf4fa;color:#0c2037;--fg:#0a203b;--muted:#445973;--blue:#006ba8}.shot figcaption,.shot figcaption b,.shot figcaption span{color:white}@media(max-width:900px){.gl-hint{display:none!important}}
 .mbar>a{flex:1;justify-content:center}
 @media(max-width:900px){.hero .wrap{display:flex;flex-direction:column;gap:20px}.hero-copy{display:contents}.hero{padding-block:102px 30px}.hero h1{font-size:clamp(3.2rem,11vw,5rem)}.hero .zone{order:0}.hero h1{order:1}.hero .lead{order:2}.hero .ctas{order:3}.gl-photo{order:4;aspect-ratio:1.35;max-height:430px}.hero .chips{order:5}.gl-feature{grid-template-columns:1fr}.gl-tools{padding-block:36px}.gl-photo>a{padding:12px}.gl-photo strong{font-size:2.15rem}.gl-photo small{font-size:11px}.gl-cert{padding:6px 10px}.gl-pair{padding:24px}.gl-feature .hero-offer{padding:14px}.q-opts button{padding:10px 13px}.gl-tools .quote{grid-template-columns:1fr}.gl-tools .q-right{padding:22px}}
+
+/* Para técnicos */
+.gl-pro-nav{display:none}
+@media (max-width:1080px){
+  .top .gl-pro-nav{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-left:auto;color:var(--blue2);font:600 .9rem/1.2 var(--body);text-decoration:none;white-space:nowrap}
+  .top .gl-pro-nav:hover{text-decoration:underline}
+}
+@media (max-width:580px){
+  .top .wrap{gap:10px}
+  .top .brand{gap:8px}
+  .top .brand b{font-size:1.24rem;line-height:1}
+  .top .brand img{width:36px;height:36px}
+  .top .gl-pro-nav{font-size:.82rem}
+}
+@media (max-width:515px){.top .brand b{white-space:normal;max-width:5.2em}}
+@media (max-width:365px){.top .wrap{gap:6px}.top .brand b{font-size:1.03rem}.top .gl-pro-nav{font-size:.77rem}.top .btn{padding-inline:10px}}
+#tecnicos{border-block:1px solid var(--line);background:var(--bg2);padding-block:clamp(48px,6.5vw,88px)}
+#tecnicos .head{margin-bottom:clamp(24px,3.4vw,44px)}
+.gl-pro-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.gl-pro{--accent:#78d6ff;--glow:#1463b14a;display:flex;flex-direction:column;align-items:flex-start;gap:18px;min-width:0;padding:clamp(24px,3vw,38px);background:radial-gradient(ellipse at 98% 0%,var(--glow),transparent 60%),var(--panel);border:1px solid var(--line2);border-radius:24px}
+.gl-pro-course{--accent:#ffab62;--glow:#cd591533}
+.gl-pro-title{display:flex;align-items:center;justify-content:space-between;width:100%;gap:10px}
+.gl-pro-title h3{font-size:clamp(2rem,3.4vw,3.1rem);line-height:1.03}
+.gl-pro-art{width:clamp(74px,8.2vw,104px);height:auto;flex:none;color:var(--accent)}
+.gl-pro p{font-size:1.03rem;line-height:1.55;color:#b8c7db;max-width:48ch}
+.gl-pro strong{display:block;color:var(--fg);font-size:1.18rem;line-height:1.3;margin-bottom:8px}
+.gl-pro .btn{margin-top:auto;background:var(--accent);color:#071321;padding:13px 21px;min-height:50px;line-height:1.25;text-align:center;max-width:100%}
+.gl-pro .btn:hover{transform:translateY(-2px);filter:brightness(1.1)}
+.gl-pro .btn svg{fill:currentColor}
+@media (max-width:760px){.gl-pro-grid{grid-template-columns:minmax(0,1fr);gap:16px}.gl-pro{padding:22px;gap:16px}.gl-pro .btn{width:100%}.gl-pro p{max-width:none}}
+@media (prefers-reduced-motion:reduce){.gl-pro .btn:hover{transform:none}}
 </style></head>
 <body>
 
@@ -720,8 +751,10 @@ footer a{color:var(--muted)}
       <a href="#trabajos">Trabajos</a>
       <a href="#otros">Estufas y cocinas</a>
       <a href="#cobertura">Cobertura</a>
+      <a href="#tecnicos">Para técnicos</a>
       
     </nav>
+    <a class="gl-pro-nav" href="#tecnicos">Para técnicos</a>
     <a class="btn btn-wa" data-wa href="https://wa.me/56993992990" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg><span>Agendar visita</span></a>
   </div>
 </header>
@@ -1078,6 +1111,38 @@ footer a{color:var(--muted)}
         <details><summary>¿El precio puede cambiar en terreno?<i aria-hidden="true"></i></summary><p>El valor final se confirma en terreno según el diagnóstico, siempre antes de comenzar el trabajo y con tu aprobación.</p></details>
         <details><summary>¿Qué hago si huele a gas?<i aria-hidden="true"></i></summary><p>Cierra la llave del gas, abre las ventanas, no enciendas luces ni artefactos y sal del lugar. Luego llama a un técnico autorizado.</p></details>
         <details><summary>¿A qué comunas van?<i aria-hidden="true"></i></summary><p>Concepción, Talcahuano, Hualpén, San Pedro de la Paz, Chiguayante y alrededores. Escríbenos tu sector y coordinamos la visita.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="tecnicos" aria-labelledby="gl-pro-heading">
+    <div class="wrap">
+      <div class="head"><h2 id="gl-pro-heading">Para técnicos</h2></div>
+      <div class="gl-pro-grid">
+        <article class="gl-pro">
+          <div class="gl-pro-title">
+            <h3>Impulso Digital</h3>
+            <svg class="gl-pro-art" aria-hidden="true" viewBox="0 0 104 72" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M15 10h55a9 9 0 0 1 9 9v26a9 9 0 0 1-9 9H37L20 66V54h-5a9 9 0 0 1-9-9V19a9 9 0 0 1 9-9Z" fill="currentColor" fill-opacity=".09"/>
+              <path d="m20 41 14-13 10 8 18-16m-11 0h11v11" stroke-width="3.5"/>
+              <circle cx="80" cy="48" r="18" fill="#102440"/><path d="M72 48h16m-8-8v16"/>
+            </svg>
+          </div>
+          <p><strong>¿Te quedan horas libres en la agenda?</strong>Creo y gestiono anuncios en Facebook e Instagram para que personas de tu zona te pidan cotizaciones por WhatsApp. Es la misma estrategia que uso en Gasfitería Lagos.</p>
+          <a class="btn" href="https://wa.me/56993992990?text=Hola%2C%20Seba.%20Vi%20Impulso%20Digital%20para%20t%C3%A9cnicos%20en%20Gasfiter%C3%ADa%20Lagos.%20Quiero%20conseguir%20m%C3%A1s%20clientes%20en%20mi%20zona.%20%C2%BFC%C3%B3mo%20funciona%20el%20servicio%20y%20cu%C3%A1nto%20cuesta%3F" target="_blank" rel="noopener" aria-label="Consultar por Impulso Digital para técnicos en WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg>Consultar por WhatsApp</a>
+        </article>
+        <article class="gl-pro gl-pro-course">
+          <div class="gl-pro-title">
+            <h3>Aprende Calefón</h3>
+            <svg class="gl-pro-art" aria-hidden="true" viewBox="0 0 104 72" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M32 12V5h18v7M26 59v8m15-8v8m15-8v8"/><rect x="16" y="12" width="50" height="47" rx="7" fill="currentColor" fill-opacity=".09"/>
+              <path d="M25 21h32M25 27h32M25 33h20"/><circle cx="30" cy="47" r="4"/><circle cx="45" cy="47" r="4"/>
+              <circle cx="74" cy="43" r="21" fill="#28202a"/><path d="m69 34 14 9-14 9Z" fill="currentColor"/>
+            </svg>
+          </div>
+          <p><strong>¿Quieres aprender a diagnosticar fallas?</strong>Aprende a mantener y reparar calefones de tiro natural y forzado con clases online y equipos reales. Puedes empezar gratis con la clase del Bosch de 6 litros.</p>
+          <a class="btn" href="https://aprendecalefon.github.io/?utm_source=gasfiterialagos&amp;utm_medium=referral&amp;utm_campaign=para_tecnicos#seleccion" target="_blank" rel="noopener" aria-label="Ver 3 clases gratis de Aprende Calefón">Ver 3 clases gratis <span aria-hidden="true">↗</span></a>
+        </article>
       </div>
     </div>
   </section>
