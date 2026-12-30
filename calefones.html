@@ -43,7 +43,7 @@
   "makesOffer": [
     {"@type": "Offer", "name": "Visita técnica", "price": "20000", "priceCurrency": "CLP"},
     {"@type": "Offer", "name": "Mantención correctiva y reparación (mano de obra)", "price": "40000", "priceCurrency": "CLP"},
-    {"@type": "Offer", "name": "Mantención profunda con kit de repuestos", "price": "65000", "priceCurrency": "CLP"}
+    {"@type": "Offer", "name": "Mantención profunda con kit de repuestos", "price": "70000", "priceCurrency": "CLP"}
   ]
 }
 </script>
@@ -702,6 +702,17 @@ footer a{color:var(--muted)}
 .mbar>a{flex:1;justify-content:center}
 @media(max-width:900px){.hero .wrap{display:flex;flex-direction:column;gap:20px}.hero-copy{display:contents}.hero{padding-block:102px 30px}.hero h1{font-size:clamp(3.2rem,11vw,5rem)}.hero .zone{order:0}.hero h1{order:1}.hero .lead{order:2}.hero .ctas{order:3}.gl-photo{order:4;aspect-ratio:1.35;max-height:430px}.hero .chips{order:5}.gl-feature{grid-template-columns:1fr}.gl-tools{padding-block:36px}.gl-photo>a{padding:12px}.gl-photo strong{font-size:2.15rem}.gl-photo small{font-size:11px}.gl-cert{padding:6px 10px}.gl-pair{padding:24px}.gl-feature .hero-offer{padding:14px}.q-opts button{padding:10px 13px}.gl-tools .quote{grid-template-columns:1fr}.gl-tools .q-right{padding:22px}}
 
+/* Desglose de la mantención y valores en pantallas estrechas */
+.gl-cost{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 14px;width:100%;padding:12px 0;border-block:1px solid var(--line2);font:500 .93rem/1.35 var(--body);color:#c8d9ec}
+.gl-cost strong{text-align:right;color:var(--fg);font-variant-numeric:tabular-nums}
+.gl-cost small{grid-column:1/-1;font-size:.82rem;color:#adbfd6}
+.price .amount{flex-wrap:wrap;row-gap:6px;font-size:clamp(2.8rem,16vw,4.4rem)}
+.price .amount small{margin:0;line-height:1.2;flex-basis:100%}
+.price.hot .kind{padding-right:105px;line-height:1.3}
+.price li.kit-li{flex-wrap:wrap}
+.price li.kit-li > span:last-child{flex:1 1 142px;min-width:0}
+@media(min-width:901px) and (max-width:1130px){.price .amount{font-size:5.2vw}}
+@media(max-width:375px){.price{padding-inline:19px}.hs-pics{flex-wrap:wrap}.hs-pics i{flex:1 1 135px}.q-right .btn{white-space:normal;text-align:center}}
 /* Para técnicos */
 .gl-pro-nav{display:none}
 @media (max-width:1080px){
@@ -807,7 +818,7 @@ footer a{color:var(--muted)}
           <div><span class="label">Cotiza en 10 segundos</span><h3 style="margin-top:12px">¿Cuánto cuesta el servicio?</h3></div>
           <div id="gl-progress"><span></span><progress max="3" value="0"></progress></div><div class="q-step"><span><b>01</b>¿Cómo funciona tu calefón?</span><div class="q-opts" data-q="tiro"><button type="button" data-v="n">🔋 Con pilas</button><button type="button" data-v="f">🔌 Con enchufe</button><button type="button" data-v="x">No sé</button></div></div>
           <div class="q-step"><span><b>02</b>¿Cuántos años tiene?</span><div class="q-opts" data-q="anos"><button type="button" data-v="m">Menos de 5</button><button type="button" data-v="M">Más de 5</button><button type="button" data-v="x">No sé</button></div></div>
-          <div class="q-step"><span><b>03</b>¿Qué necesitas?</span><div class="q-opts" data-q="nec"><button type="button" data-v="mant">Mantención</button><button type="button" data-v="falla">Tiene una falla</button></div></div>
+          <div class="q-step"><span><b>03</b>¿Qué necesitas?</span><div class="q-opts" data-q="nec"><button type="button" data-v="mant">Mantención</button><button type="button" data-v="falla">Tiene una falla</button><button type="button" data-v="cambio">Cambio de calefón</button></div></div>
         </div>
         <div class="q-right" aria-live="polite">
           <span class="q-tag" id="q-tag">TU RESULTADO</span>
@@ -822,11 +833,12 @@ footer a{color:var(--muted)}
         <a href="#tarifas" class="ho-star">
           <span class="hs-tag">MANTENCIÓN PROFUNDA</span>
           <span class="hs-sub">Para calefones de más de 5 años · <b>kit de repuestos nuevos incluido</b></span>
-          <span class="hs-prices"><span><em>Valor total · repuestos incluidos</em><b data-count="65000">$65.000</b></span></span>
+          <span class="hs-prices"><span><em>Valor total con kit</em><b data-count="70000">$70.000</b></span></span>
+          <span class="gl-cost"><span>Mano de obra</span><strong>$50.000</strong><span>Kit de repuestos</span><strong>$20.000</strong><small>Kit incluido según compatibilidad del modelo.</small></span>
           <span class="hs-vt">GARANTÍA ESCRITA 3 MESES</span>
           <span class="hs-pics"><img src="img/kit1.jpg" alt="Kit de repuestos de desgaste"><img src="img/kit2.jpg" alt="Repuestos de la válvula de agua"><i>Membrana, prensaestopa, estabilizador de caudal y microswitch</i></span>
         </a>
-        <a class="btn btn-wa hs-btn" data-wa="Hola, quiero agendar una mantención profunda para mi calefón." href="https://wa.me/56993992990" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar mantención profunda</a>
+        <a class="btn btn-wa hs-btn" data-wa="Hola, quiero agendar la mantención profunda de $70.000. ¿Me confirmas si el kit incluido es compatible con mi calefón?" href="https://wa.me/56993992990" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar mantención profunda</a>
         <div class="ho-mini"><a href="#tarifas"><span>Visita técnica</span><b>$20.000</b><em class="vt">VALOR TOTAL</em></a><a href="#tarifas"><span>Correctiva</span><b>$40.000</b><em class="vt">VALOR TOTAL</em></a></div>
         <p class="ho-note">Otros repuestos solo se cambian si presentan falla o deterioro, y siempre con tu aprobación.</p>
       </div></div></div><section id="resenas" style="background:var(--bg2);border-block:1px solid var(--line)">
@@ -887,7 +899,8 @@ footer a{color:var(--muted)}
           <span class="kind">Con kit de desgaste</span>
           <h3>Mantención profunda</h3>
           <span class="fit hot">Para calefones de más de 5 años</span>
-          <div class="amount"><sup>$</sup>65.000<small>VALOR TOTAL</small></div>
+          <div class="amount"><sup>$</sup>70.000<small>VALOR TOTAL</small></div>
+          <span class="gl-cost"><span>Mano de obra</span><strong>$50.000</strong><span>Kit de repuestos</span><strong>$20.000</strong><small>Kit incluido según compatibilidad del modelo.</small></span>
           <ul>
             <li><svg aria-hidden="true"><use href="#ok"/></svg>Desarme completo, pieza por pieza</li>
             <li class="kit-li"><span class="kit-pics"><img src="img/kit1.jpg" alt="Kit de repuestos de desgaste"><img src="img/kit2.jpg" alt="Repuestos de la válvula de agua"></span><span><b>KIT DE REPUESTOS INCLUIDO*</b>Membrana, prensaestopa, estabilizador de caudal y cambio preventivo de microswitch</span></li>
@@ -897,7 +910,7 @@ footer a{color:var(--muted)}
             <li><svg aria-hidden="true"><use href="#ok"/></svg>Garantía 3 meses por escrito</li>
           </ul>
           <p class="note">Otros repuestos (caja de pilas, módulo de encendido, bujías) solo se reemplazan si presentan falla o deterioro, y se cobran aparte.</p>
-          <a class="btn btn-wa" data-wa="Hola, quiero agendar una mantención profunda para mi calefón." href="https://wa.me/56993992990" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar profunda</a>
+          <a class="btn btn-wa" data-wa="Hola, quiero agendar la mantención profunda de $70.000. ¿Me confirmas si el kit incluido es compatible con mi calefón?" href="https://wa.me/56993992990" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar profunda</a>
         </article>
       </div>
       <div class="kitband rv">
@@ -930,7 +943,7 @@ footer a{color:var(--muted)}
         <article class="price rv">
           <span class="kind">Calefón nuevo</span>
           <h3>Instalación desde cero</h3>
-          <div class="amount"><small style="margin:0 8px .7rem 0">DESDE</small><sup>$</sup>100.000<small>MANO DE OBRA</small></div>
+          <div class="amount"><small>DESDE</small><sup>$</sup>100.000<small>MANO DE OBRA</small></div>
           <ul>
             <li><svg aria-hidden="true"><use href="#ok"/></svg>Instalación de calefón nuevo</li>
             <li><svg aria-hidden="true"><use href="#ok"/></svg>Conexión de agua y gas</li>
@@ -940,17 +953,18 @@ footer a{color:var(--muted)}
           <a class="btn btn-line" data-wa="Hola, quiero cotizar la instalación de un calefón desde cero." href="https://wa.me/56993992990" target="_blank" rel="noopener">Cotizar instalación</a>
         </article>
         <article class="price rv">
-          <span class="kind">Reemplazo</span>
+          <span class="kind">Recambio directo</span>
           <h3>Cambio de calefón</h3>
-          <div class="amount"><sup>$</sup>65.000<small>MANO DE OBRA</small></div>
+          <div class="amount"><small>DESDE</small><sup>$</sup>65.000<small>MANO DE OBRA</small></div>
+          <p>Aplica si el equipo nuevo va en el mismo lugar y es compatible con las conexiones de agua, gas y el ducto de evacuación.</p>
           <ul>
             <li><svg aria-hidden="true"><use href="#ok"/></svg>Retiro del calefón antiguo</li>
             <li><svg aria-hidden="true"><use href="#ok"/></svg>Instalación del equipo nuevo</li>
             <li><svg aria-hidden="true"><use href="#ok"/></svg>Prueba de fugas y encendido</li>
             <li><svg aria-hidden="true"><use href="#ok"/></svg>Te asesoramos para elegir el equipo</li>
           </ul>
-          <p class="note">Repuestos como fittings, si son necesarios, se cobran aparte y con tu aprobación.</p>
-          <a class="btn btn-line" data-wa="Hola, quiero cotizar el cambio de mi calefón." href="https://wa.me/56993992990" target="_blank" rel="noopener">Cotizar cambio</a>
+          <p class="note">Si hay que modificar cañerías de agua o gas, soldar o adaptar el ducto, te cotizamos esos trabajos y los materiales por separado. Solo avanzamos con tu aprobación.</p>
+          <a class="btn btn-line" data-wa="Hola, quiero cotizar el cambio de mi calefón. ¿Qué fotos necesitas para confirmar si corresponde un recambio directo?" href="https://wa.me/56993992990" target="_blank" rel="noopener">Cotizar cambio</a>
         </article>
         <article class="price rv">
           <span class="kind">Tipo de gas</span>
@@ -1118,6 +1132,8 @@ footer a{color:var(--muted)}
       <div class="faq rv">
         <details><summary>Mi calefón no enciende, ¿qué reviso antes?<i aria-hidden="true"></i></summary><p>Muchas veces se soluciona en un minuto: revisa que el interruptor esté encendido, que la perilla del agua (la de la derecha) esté girada completamente hacia la derecha, pruébalo con pilas nuevas y confirma que al balón le quede gas. Si revisaste todo y sigue sin encender, escríbenos.</p></details>
         <details><summary>¿Qué diferencia hay entre la reparación y la profunda?<i aria-hidden="true"></i></summary><p>La reparación soluciona una falla puntual: encendido, contactos o repuestos menores. La profunda incluye el desarme completo del equipo y el cambio del kit de repuestos de desgaste de la válvula de agua, por eso toma más tiempo.</p></details>
+        <details><summary>¿Qué incluyen los $70.000 de la mantención profunda?<i aria-hidden="true"></i></summary><p>El total incluye $50.000 de mano de obra y $20.000 del kit de repuestos, según compatibilidad del modelo. Si hace falta otra pieza, te informamos el precio y pedimos tu aprobación antes de cambiarla.</p></details>
+        <details><summary>¿Cuándo cuesta $65.000 el cambio de calefón?<i aria-hidden="true"></i></summary><p>La mano de obra cuesta $65.000 si el nuevo calefón va en el mismo lugar y las conexiones de agua, gas y evacuación son compatibles. Las modificaciones, soldaduras, ajustes del ducto y materiales se cotizan aparte, con tu aprobación previa. Envíanos una foto del equipo actual, las conexiones y el ducto, junto con el modelo nuevo.</p></details>
         <details><summary>¿Cada cuánto hay que hacerle mantención profunda?<i aria-hidden="true"></i></summary><p>La recomendamos si tu calefón tiene más de 5 años o nunca se le ha hecho una mantención completa.</p></details>
         <details><summary>¿La visita técnica se paga aparte?<i aria-hidden="true"></i></summary><p>La visita cuesta $20.000. Si apruebas la reparación o mantención, se descuenta completa del total. Si es una falla menor sin repuestos, pagas solo la visita.</p></details>
         <details><summary>¿El precio puede cambiar en terreno?<i aria-hidden="true"></i></summary><p>El valor final se confirma en terreno según el diagnóstico, siempre antes de comenzar el trabajo y con tu aprobación.</p></details>
@@ -1191,7 +1207,7 @@ footer a{color:var(--muted)}
   </div>
 </footer>
 
-<div class="mbar" id="mbar"><a class="btn btn-line" href="#cotizador">Cotizar</a><a class="btn btn-wa" data-wa="Hola, quiero agendar una mantención profunda para mi calefón." href="https://wa.me/56993992990" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar</a></div>
+<div class="mbar" id="mbar"><a class="btn btn-line" href="#cotizador">Cotizar</a><a class="btn btn-wa" data-wa href="https://wa.me/56993992990" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar</a></div>
 <a class="float" data-wa href="https://wa.me/56993992990" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a>
 
 <script>
@@ -1308,27 +1324,31 @@ footer a{color:var(--muted)}
   function fmt(n){return '$'+n.toLocaleString('es-CL')}
   function anim(to,txt){ cancelAnimationFrame(raf); var from=shown,t0=null;
     function step(t){ if(t0===null)t0=t; var k=Math.min(1,(t-t0)/600); k=1-Math.pow(1-k,3); shown=Math.round(from+(to-from)*k);
-      $('q-price').innerHTML=fmt(shown)+'<small>'+(txt||'VALOR TOTAL')+'</small>'; if(k<1)raf=requestAnimationFrame(step);} raf=requestAnimationFrame(step); }
+      $('q-price').innerHTML=(st.nec==='cambio'?'<small>DESDE</small>':'')+fmt(shown)+'<small>'+(txt||'VALOR TOTAL')+'</small>'; if(k<1)raf=requestAnimationFrame(step);} raf=requestAnimationFrame(step); }
   function upd(){
     if(!st.tiro||!st.anos||!st.nec) return;
     var tiroTxt={n:'con pilas (tiro natural)',f:'con enchufe (tiro forzado)',x:'(no sé el tipo)'}[st.tiro];
     var anosTxt={m:'menos de 5 años',M:'más de 5 años',x:'no sé cuántos años'}[st.anos];
     var svc,title,text,price,small='VALOR TOTAL';
-    if(st.nec==='falla' && st.anos==='m'){ svc='Reparación'; title='Mantención correctiva y reparación'; price=40000;
+    if(st.nec==='cambio'){ svc='Cambio de calefón'; title='Cambio de calefón'; price=65000; small='MANO DE OBRA · RECAMBIO DIRECTO';
+      text='En el mismo lugar, con conexiones de agua, gas y ducto compatibles. Las modificaciones de cañerías, soldaduras, ajustes del ducto y materiales se cotizan aparte, con tu aprobación previa. Envíanos fotos de la instalación y el modelo nuevo para confirmar el valor.'; }
+    else if(st.nec==='falla' && st.anos==='m'){ svc='Reparación'; title='Mantención correctiva y reparación'; price=40000;
       text='Antes de agendar, revisa interruptor, perilla del agua, pilas y gas. Si sigue sin encender, encontramos la falla y la reparamos en la misma visita.'; }
     else if(st.nec==='falla'){ svc='Reparación'; title='Mantención correctiva y reparación'; price=40000;
-      text='Encontramos la falla y la reparamos en la misma visita. Como tu calefón tiene más años, te recomendamos evaluar la mantención profunda ($65.000 con repuestos incluidos).'; }
+      text='Revisamos la falla y te explicamos cómo repararla. Si corresponde una mantención profunda, el total es $70.000 ($50.000 de mano de obra y $20.000 del kit de repuestos compatible).'; }
     else if(st.anos==='m'){ svc='Visita técnica'; title='Visita técnica'; price=20000;
       text='Si tu calefón tiene menos de 5 años y funciona bien, revisamos su estado y te decimos si necesita algo. Si haces un trabajo con nosotros, la visita se descuenta del total.'; }
-    else { svc='Mantención profunda'; title='Mantención profunda'; price=65000;
-      text=(st.anos==='x'?'Si no sabes cuántos años tiene o si nunca le cambiaron piezas, lo más seguro es la profunda. ':'')+'Desarme completo con kit de repuestos nuevo: membrana, prensaestopa, estabilizador de caudal y microswitch.'; }
-    $('q-tag').textContent= st.nec==='falla'?'TE CORRESPONDE':'RECOMENDADA PARA TU CALEFÓN';
+    else { svc='Mantención profunda'; title='Mantención profunda'; price=70000;
+      text='Incluye $50.000 de mano de obra y $20.000 del kit de repuestos. Desarmamos y limpiamos el equipo. El kit incluye membrana, prensaestopa, estabilizador de caudal y microswitch, según compatibilidad del modelo.'; }
+    $('q-tag').textContent= st.nec==='cambio'?'COTIZACIÓN':st.nec==='falla'?'TE CORRESPONDE':'RECOMENDADA PARA TU CALEFÓN';
     $('q-title').textContent=title;
     anim(price,small);
     $('q-text').textContent=text; $('q-text').classList.remove('q-empty');
-    var msg='Hola, quiero agendar: '+svc+'. Mi calefón es '+tiroTxt+' y tiene '+anosTxt+'.';
+    var action=st.nec==='cambio'?'Cotizar':'Agendar';
+    var msg='Hola, quiero '+action.toLowerCase()+' '+(st.nec==='cambio'?'el cambio de mi calefón':'una '+svc.toLowerCase())+(svc==='Mantención profunda'?' por '+fmt(price)+' con el kit incluido':'')+'. ';
+    msg+=(st.tiro==='x'?'No sé qué tipo de calefón tengo.':'Mi calefón funciona '+tiroTxt+'.')+' '+(st.anos==='x'?'No sé cuántos años tiene.':'Tiene '+anosTxt+'.');
     var b=$('q-btn'); b.style.display=''; b.href='https://wa.me/56993992990?text='+encodeURIComponent(msg);
-    b.lastChild.textContent='Agendar '+svc.toLowerCase();
+    b.lastChild.textContent=action+' '+svc.toLowerCase();
   }
   box.querySelectorAll('.q-opts').forEach(function(g){ g.querySelectorAll('button').forEach(function(btn){ btn.addEventListener('click',function(){
     g.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===btn)}); st[g.dataset.q]=btn.dataset.v; upd(); }); }); });

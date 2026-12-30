@@ -5,9 +5,21 @@ const chat = msg => 'https://wa.me/56993992990?text='+encodeURIComponent(msg);
 const diagnosis = 'Si apruebas el trabajo, se descuenta el valor de la visita del total.';
 const services = [
   {id:'calefones', title:'Calefones', audience:['hogar','negocio'],
-   description:'Diagnóstico y reparación de calefones de tiro natural y forzado. También realizo mantenciones, cambios e instalaciones.',
-   rates:[['Visita y diagnóstico','$20.000'],['Mantención correctiva y reparación','$40.000'],['Mantención profunda con kit de desgaste','$65.000'],['Cambio de calefón · mano de obra','$65.000'],['Instalación · mano de obra','Desde $100.000'],['Conversión compatible · mano de obra','$50.000']],
-   note:diagnosis+' Los repuestos adicionales se cotizan antes de instalarlos. Garantía por escrito de 3 meses en la mano de obra.'},
+   description:'Servicio a domicilio para calefones de tiro natural y forzado.',
+   rates:[
+     ['Visita y diagnóstico','$20.000'],
+     ['Mantención correctiva y reparación','$40.000'],
+     ['Mantención profunda','$70.000',{
+       items:[['Mano de obra','$50.000'],['Kit de repuestos','$20.000']],
+       note:'Kit incluido según compatibilidad del modelo.'
+     }],
+     ['Cambio de calefón','Desde $65.000',{
+       note:'Mano de obra en el mismo lugar, con conexiones y ducto compatibles. Las modificaciones de cañerías de gas o agua, soldaduras, ajustes del ducto y materiales se cotizan aparte.'
+     }],
+     ['Instalación · mano de obra','Desde $100.000'],
+     ['Conversión compatible · mano de obra','$50.000']
+   ],
+   note:diagnosis+' Cualquier extra requiere tu aprobación. Garantía escrita de 3 meses en la mano de obra.'},
   {id:'griferia',title:'Gasfitería',audience:['hogar','negocio'],
    description:'¿Gotea una llave o hay agua bajo el lavaplatos? Reviso filtraciones y cambio monomandos, grifería y flexibles.',
    rates:[['Revisión del caso por foto','A cotizar']],
@@ -55,13 +67,19 @@ function show(html) {
   panel.scrollTop=0;
   $('#panelTitle').focus({preventScroll:true});
 }
+function rateRow([name,price,info]) {
+  if(!info) return '<div><dt>'+name+'</dt><dd>'+price+'</dd></div>';
+  const parts=info.items?'<dl class="parts">'+info.items.map(rateRow).join('')+'</dl>':'';
+  return '<div class="itemized'+(parts?' included':'')+'"><dt>'+name+'</dt><dd>'+price+'</dd>'+
+    '<dd class="scope">'+parts+'<span>'+info.note+'</span></dd></div>';
+}
 function detail(s) {
   const pages={calefones:['calefones.html','Ver cotizador, trabajos y reseñas'],cocinas:['cocinas.html','Ver servicio de cocinas a gas'],estufas:['estufas.html','Ver servicio de estufas a gas'],industrial:['cocinas-industriales.html','Ver servicio de cocinas industriales']};
   const page=pages[s.id];
   const more=page?'<a class="tlink more-service" href="'+page[0]+'">'+page[1]+'</a>':'';
   show(media(s)+'<div class="dialogContent"><div class="eyebrow">Servicio técnico</div>'+
        '<h2 tabindex="-1" id="panelTitle">'+s.title+'</h2><p>'+s.description+'</p>'+
-       '<dl class="rates">'+s.rates.map(r=>'<div><dt>'+r[0]+'</dt><dd>'+r[1]+'</dd></div>').join('')+'</dl>'+
+       '<dl class="rates">'+s.rates.map(rateRow).join('')+'</dl>'+
        '<p class="note">'+s.note+'</p><button class="btn primary" data-service="'+s.id+'">'+icon('calendar')+
        (s.id==='griferia'?'Cotizar por foto':s.id==='estufas'?'Coordinar atención':'Solicitar visita')+'</button>'+more+'</div>');
 }

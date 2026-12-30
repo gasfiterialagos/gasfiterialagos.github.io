@@ -114,6 +114,14 @@ dialog .eyebrow{font-size:12px}
 .rates{margin:18px 0;font-size:14px}
 .rates div{display:flex;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px solid #e5ebf2}
 .rates dd{margin:0;font-weight:800;white-space:nowrap}
+.rates .itemized{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 8px}
+.rates .itemized>dt{font-weight:800}
+.rates .scope{grid-column:1/-1;white-space:normal;font-size:13px;font-weight:500;color:var(--muted);line-height:1.5}
+.rates .included{background:#eef6ff;border:1px solid #cce2fa;border-radius:12px;padding:12px;margin:10px 0 2px}
+.rates .included>dd:first-of-type{color:#075fc4;font-size:1.08em;line-height:1.4}
+.rates .parts{margin:0 0 6px;padding-top:5px;border-top:1px solid #cce2fa;color:var(--ink);font-variant-numeric:tabular-nums}
+.rates .parts div{padding:2px 0;border:0}
+.rates .parts dd{font-weight:600}
 dialog .note{font-size:13px;line-height:1.55}
 label{display:block;font-weight:800;font-size:14px;margin-top:16px}
 label small{font-size:13px;color:var(--muted);font-weight:500}
