@@ -53,7 +53,11 @@ function menu(open) {
 trigger.addEventListener('click',()=>menu(!nav.classList.contains('open')));
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){menu(false);trigger.focus();}});
 function highlight(){
-  const active = ['cobertura','servicios','inicio'].find(id=>$('#'+id).getBoundingClientRect().top<Math.min(220,window.innerHeight*.46))||'inicio';
+  const atEnd = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+  const active = atEnd ? 'perfil' : ['perfil','cobertura','servicios','inicio'].find(id=>{
+    const section = document.getElementById(id);
+    return section && section.getBoundingClientRect().top < Math.min(220,window.innerHeight*.46);
+  }) || 'inicio';
   nav.querySelectorAll('a').forEach(a=>{
     a.classList.toggle('current',a.hash==='#'+active);
     if (a.hash==='#'+active) a.setAttribute('aria-current','location'); else a.removeAttribute('aria-current');
