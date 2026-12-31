@@ -88,13 +88,19 @@ function detail(s) {
        (s.id==='griferia'?'Cotizar por foto':s.id==='estufas'?'Coordinar atención':'Solicitar visita')+'</button>'+more+'</div>');
 }
 function tech(){
-  show('<div class="dialogContent"><div class="eyebrow">Gasfitería Lagos</div><h2 tabindex="-1" id="panelTitle">Para técnicos</h2>'+
-    '<section class="tech"><h3>Impulso Digital</h3><p>¿Te gustaría que tus clientes te encontraran como tú me encontraste a mí?</p>'+
+  const courseUrl='https://aprendecalefon.github.io/?utm_source=gasfiterialagos&amp;utm_medium=referral&amp;utm_campaign=para_tecnicos#seleccion';
+  show('<div class="tech-panel"><div class="tech-head"><div class="eyebrow">Gasfitería Lagos</div><h2 tabindex="-1" id="panelTitle">Para técnicos</h2></div>'+
+    '<div class="tech-grid"><section class="tech" aria-labelledby="impulso-title">'+
+    '<img class="tech-art" src="impulso-lagos.jpg" width="1080" height="537" alt="Un técnico recibe consultas de su zona por celular junto a sus herramientas." decoding="async">'+
+    '<div class="tech-body"><h3 id="impulso-title">Impulso Digital</h3><p>¿Te gustaría que tus clientes te encontraran como tú me encontraste a mí?</p>'+
     '<p>Soy técnico al igual que tú. Desarrollé mi propio sistema para atraer clientes y hoy lo implemento en los negocios de otros colegas.</p>'+
     '<details><summary>¿Qué incluye el servicio?</summary><p>Me encargo de diseñar tus anuncios, gestionar tu publicidad y optimizar tus campañas para conseguir solicitudes de trabajo directamente en tu WhatsApp, dentro de las comunas donde quieres trabajar.</p><p>Menos dependencia de las recomendaciones. Más oportunidades para llenar tu agenda.</p></details>'+
-    '<a class="btn primary" target="_blank" rel="noopener" href="'+chat('Hola, Seba. Vi Impulso Digital para técnicos en Gasfitería Lagos. Quiero conseguir más clientes en mi zona. ¿Cómo funciona el servicio y cuánto cuesta?')+'">'+icon('wa')+'Quiero potenciar mi negocio</a></section>'+
-    '<section class="tech"><h3>Aprende Calefón</h3><p>Aprende a diagnosticar fallas y hacer mantenciones en calefones de tiro natural y forzado con animaciones y reparaciones en terreno.</p>'+
-    '<a class="tlink" href="https://aprendecalefon.github.io/?utm_source=gasfiterialagos&amp;utm_medium=referral&amp;utm_campaign=para_tecnicos#seleccion" target="_blank" rel="noopener">Ver 3 clases gratis</a></section></div>');
+    '</div><a class="btn primary" target="_blank" rel="noopener" href="'+chat('Hola, Seba. Vi Impulso Digital para técnicos en Gasfitería Lagos. Quiero conseguir más clientes en mi zona. ¿Cómo funciona el servicio y cuánto cuesta?')+'">'+icon('wa')+'Quiero potenciar mi negocio</a></section>'+
+    '<section class="tech" aria-labelledby="aprende-title">'+
+    '<a class="tech-course" href="'+courseUrl+'" target="_blank" rel="noopener" aria-label="Abrir las clases de Aprende Calefón">'+
+    '<img class="tech-art" src="aprende-calefon-lagos.jpg" width="1080" height="537" alt="Clase en una tablet junto a un calefón abierto y un multímetro." decoding="async"></a>'+
+    '<div class="tech-body"><h3 id="aprende-title">Aprende Calefón</h3><p>Aprende a diagnosticar fallas y hacer mantenciones en calefones de tiro natural y forzado con animaciones y reparaciones en terreno.</p></div>'+
+    '<a class="btn tech-lesson" href="'+courseUrl+'" target="_blank" rel="noopener">Ver 3 clases gratis'+icon('out')+'</a></section></div></div>');
 }
 function visit(id='',town=''){
   show('<form class="dialogContent" id="visit"><div class="eyebrow">Gasfitería Lagos</div><h2 tabindex="-1" id="panelTitle">Coordina tu atención</h2>'+
